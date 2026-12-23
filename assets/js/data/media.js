@@ -41,6 +41,15 @@ export const mediaSkills = [
 // Newest first
 export const jobs = [
   {
+    title: { en: 'Đêm Hội Trăng Rằm', vi: 'Đêm Hội Trăng Rằm' },
+    meta: { en: '09/2026, Lưu Hữu Phước Park', vi: '09/2026, Công viên Lưu Hữu Phước' },
+    text: {
+      en: 'I photographed the performances, activities and gift giving, so the fan page had photos to post in time.',
+      vi: 'Chụp văn nghệ, giao lưu và trao quà, gửi ảnh kịp cho fanpage đăng.',
+    },
+    url: 'https://www.facebook.com/demhoitrangramnsmt',
+  },
+  {
     title: { en: 'Đổi Rác Lấy Quà Cần Thơ', vi: 'Đổi Rác Lấy Quà Cần Thơ' },
     meta: { en: '31/05/2026, Lưu Hữu Phước Park', vi: '31/05/2026, Công viên Lưu Hữu Phước' },
     text: {
@@ -50,7 +59,7 @@ export const jobs = [
     url: 'https://www.facebook.com/doiraclayquacantho',
   },
   {
-    title: { en: 'Xuân Yêu Thương 2026', vi: 'Xuân Yêu Thương 2026' },
+    title: { en: 'Xuân Yêu Thương', vi: 'Xuân Yêu Thương' },
     meta: {
       en: '07/02/2026, Mỹ Khánh, Lưu Hữu Phước Park and the City People’s Committee',
       vi: '07/02/2026, KDL Mỹ Khánh, Công viên Lưu Hữu Phước và UBND TP. Cần Thơ',
@@ -60,14 +69,5 @@ export const jobs = [
       vi: 'Chụp ảnh cả ngày ở các điểm, sắp xếp đội hình cho từng nhóm chụp lưu niệm.',
     },
     url: 'https://www.facebook.com/xuanyeuthuongct',
-  },
-  {
-    title: { en: 'Đêm Hội Trăng Rằm', vi: 'Đêm Hội Trăng Rằm' },
-    meta: { en: 'Mid-Autumn festival', vi: 'Trung Thu' },
-    text: {
-      en: 'I photographed the performances, activities and gift giving, so the fan page had photos to post in time.',
-      vi: 'Chụp văn nghệ, giao lưu và trao quà, gửi ảnh kịp cho fanpage đăng.',
-    },
-    url: 'https://www.facebook.com/demhoitrangramnsmt',
   },
 ];

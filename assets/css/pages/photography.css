@@ -57,6 +57,17 @@
   padding-top: clamp(3.5rem, 6vw, 5.5rem);
 }
 
+.experience__intro {
+  max-width: 46rem;
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+}
+
+.experience__intro p {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  font-size: var(--text-lead);
+}
+
 .job {
   display: grid;
   gap: 0.5rem 3rem;
@@ -68,12 +79,8 @@
   font-size: 1.25rem;
 }
 
-.job__role {
-  margin-top: 0.25rem;
-  font-weight: 500;
-}
-
 .job__meta {
+  margin-top: 0.25rem;
   color: var(--ink-soft);
 }
 

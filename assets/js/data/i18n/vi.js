@@ -29,7 +29,6 @@ export const vi = {
   'about.major': 'Công nghệ Thông tin, dự kiến tốt nghiệp năm 2027',
   'about.languageLabel': 'Tiếng Anh',
   'about.language': 'VSTEP bậc 3 (B1), 10/2025',
-  'about.certificate': 'Xem chứng chỉ',
 
   'side.title': 'Ngoài lập trình, tôi chụp ảnh',
   'side.text': 'Ba năm nay tôi chụp sự kiện, chân dung và kỷ yếu.',
@@ -50,7 +49,8 @@ export const vi = {
   'media.close': 'Đóng',
   'media.skillsTitle': 'Tôi làm được gì',
   'media.experienceTitle': 'Kinh nghiệm làm việc',
-  'media.role': 'Chụp ảnh, truyền thông online',
+  'media.experienceLead':
+    'Tôi cộng tác với Tạp chí Gia đình Việt Nam tại Cần Thơ được 3 năm, chụp ảnh và làm truyền thông online cho 3 sự kiện tổ chức mỗi năm một lần.',
   'media.fanpage': 'Xem fanpage',
   'media.contactTitle': 'Bạn cần người chụp ảnh?',
   'media.contactLead': 'Gửi tôi ngày chụp, địa điểm và kiểu ảnh bạn thích.',

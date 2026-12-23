@@ -29,7 +29,6 @@ export const en = {
   'about.major': 'Information Technology, expected graduation in 2027',
   'about.languageLabel': 'English',
   'about.language': 'VSTEP level 3 (B1), 10/2025',
-  'about.certificate': 'See the certificate',
 
   'side.title': 'Outside of code, I take photos',
   'side.text': 'I have been shooting events, portraits and graduations for three years.',
@@ -49,7 +48,8 @@ export const en = {
   'media.close': 'Close',
   'media.skillsTitle': 'What I can do',
   'media.experienceTitle': 'Work experience',
-  'media.role': 'Photographer, online media team',
+  'media.experienceLead':
+    'For three years I have worked with Vietnam Family Magazine (Tạp chí Gia đình Việt Nam) in Cần Thơ, taking photos and doing online media for three events it holds every year.',
   'media.fanpage': 'See the fan page',
   'media.contactTitle': 'Need a photographer?',
   'media.contactLead': 'Email me the date, the place and the kind of photos you like.',

@@ -21,7 +21,6 @@ function buildJob(job) {
       'div',
       {},
       el('h3', {}, pick(job.title)),
-      el('p', { class: 'job__role' }, t('media.role')),
       el('p', { class: 'job__meta' }, pick(job.meta)),
     ),
     el('div', {}, el('p', {}, pick(job.text)), el('a', { href: job.url }, t('media.fanpage'))),
