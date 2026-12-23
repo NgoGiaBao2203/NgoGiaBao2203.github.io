@@ -6,24 +6,24 @@ export const vi = {
   'nav.label': 'Điều hướng chính',
   'nav.skills': 'Kỹ năng',
   'nav.projects': 'Dự án',
-  'nav.about': 'Giới thiệu',
+  'nav.about': 'Về tôi',
   'nav.photography': 'Nhiếp ảnh',
 
   'hero.role': 'Lập trình viên Full-stack',
   'hero.lead':
-    'Tôi làm trọn vẹn một ứng dụng web: từ giao diện người dùng nhìn thấy, hệ thống chạy phía sau, đến việc đưa lên mạng để mọi người sử dụng.',
+    'Tôi làm web từ đầu đến cuối: thiết kế giao diện, viết phần xử lý phía sau, rồi đưa trang lên mạng.',
   'hero.projects': 'Xem dự án',
   'hero.contact': 'Liên hệ',
 
   'projects.more': 'Dự án khác',
   'projects.stack': 'Công nghệ:',
-  'projects.note': 'Giao diện là thật, dữ liệu là dữ liệu mẫu.',
+  'projects.note': 'Giao diện thật, số liệu trong ảnh là dữ liệu mẫu.',
 
-  'about.title': 'Giới thiệu',
+  'about.title': 'Về tôi',
   'about.now':
-    'Tôi là sinh viên năm cuối ngành Công nghệ Thông tin ở Cần Thơ, đang tìm vị trí thực tập lập trình viên. Tôi tìm hiểu kỹ người dùng cần gì trước, rồi mới biến nó thành phần mềm dễ dùng.',
+    'Tôi là Bảo, sinh viên năm cuối ngành Công nghệ Thông tin, Đại học Nam Cần Thơ. Tôi đang tìm chỗ thực tập lập trình.',
   'about.next':
-    'Tôi chủ động học cái mới, có trách nhiệm với phần việc của mình và làm đúng hạn. Về lâu dài, tôi muốn trở thành một senior software engineer.',
+    'Khi làm dự án, tôi hỏi kỹ yêu cầu rồi mới viết code. Gặp cái chưa biết thì tự tìm hiểu, đã nhận việc thì làm đúng hạn. Sau này tôi muốn trở thành senior software engineer.',
   'about.studyLabel': 'Học vấn',
   'about.school': 'Trường Đại học Nam Cần Thơ',
   'about.major': 'Công nghệ Thông tin, dự kiến tốt nghiệp năm 2027',
@@ -31,27 +31,29 @@ export const vi = {
   'about.language': 'VSTEP bậc 3 (B1), 10/2025',
   'about.certificate': 'Xem chứng chỉ',
 
-  'side.title': 'Tôi cũng chụp ảnh',
-  'side.text': 'Ba năm chụp sự kiện, chân dung và kỷ yếu, song song với công việc lập trình.',
-  'side.link': 'Xem ảnh tôi chụp',
+  'side.title': 'Ngoài lập trình, tôi chụp ảnh',
+  'side.text': 'Ba năm nay tôi chụp sự kiện, chân dung và kỷ yếu.',
+  'side.link': 'Xem ảnh',
 
-  'contact.title': 'Cùng làm việc nhé',
+  'contact.title': 'Liên hệ',
   'contact.lead':
-    'Nếu bạn đang tìm thực tập sinh full-stack hoặc có dự án muốn trao đổi, hãy gửi email cho tôi.',
+    'Bạn cần thực tập sinh full-stack, hay muốn hỏi thêm về dự án? Cứ gửi email cho tôi.',
   'contact.note': 'Ngô Gia Bảo, Cần Thơ, Việt Nam.',
 
-  'media.title': 'Ảnh về con người, sự kiện và những góc yên tĩnh',
+  'media.title': 'Nhiếp ảnh và truyền thông',
   'media.lead':
-    'Lập trình là công việc chính của tôi. Nhiếp ảnh là việc tôi làm song song suốt ba năm qua: sự kiện, chân dung, cặp đôi và kỷ yếu.',
-  'media.gallery': 'Ảnh chọn lọc',
+    'Ngoài lập trình, tôi chụp ảnh và làm truyền thông được 3 năm: sự kiện, chân dung, cặp đôi và kỷ yếu.',
+  'media.gallery': 'Ảnh đã chụp',
   'media.viewer': 'Ảnh',
   'media.previous': 'Trước',
   'media.next': 'Sau',
   'media.close': 'Đóng',
-  'media.skillsTitle': 'Việc tôi làm trong một buổi chụp',
-  'media.eventsTitle': 'Hoạt động cộng đồng ở Cần Thơ',
+  'media.skillsTitle': 'Tôi làm được gì',
+  'media.experienceTitle': 'Kinh nghiệm làm việc',
+  'media.role': 'Chụp ảnh, truyền thông online',
+  'media.fanpage': 'Xem fanpage',
   'media.contactTitle': 'Bạn cần người chụp ảnh?',
-  'media.contactLead': 'Gửi tôi ngày, địa điểm và điều bạn muốn lưu lại.',
+  'media.contactLead': 'Gửi tôi ngày chụp, địa điểm và kiểu ảnh bạn thích.',
 
   'photos.couple': 'Một cặp đôi cười đùa trước gian bếp lá, bên dây phơi quần áo',
   'photos.friends': 'Bốn người bạn nắm tay nhau trong ngày tốt nghiệp',

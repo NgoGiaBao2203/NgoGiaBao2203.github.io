@@ -11,40 +11,41 @@ export const mediaSkills = [
   {
     title: { en: 'Events', vi: 'Sự kiện' },
     text: {
-      en: 'Group activities, moments on stage and behind it, and arranging people for group photos.',
-      vi: 'Hoạt động tập thể, khoảnh khắc sân khấu và hậu trường, sắp xếp đội hình chụp ảnh nhóm.',
+      en: 'Activities, stage and backstage. I also arrange people for group photos.',
+      vi: 'Chụp hoạt động, sân khấu, hậu trường. Sắp xếp đội hình khi chụp ảnh nhóm.',
     },
   },
   {
     title: { en: 'Portraits, couples, graduations', vi: 'Chân dung, cặp đôi, kỷ yếu' },
     text: {
-      en: 'Outdoor sessions in natural light, with a flash when the place needs it.',
-      vi: 'Buổi chụp ngoài trời với ánh sáng tự nhiên, dùng thêm đèn khi không gian cần.',
+      en: 'Outdoors in natural light, with a flash when it is too dark.',
+      vi: 'Chụp ngoài trời với ánh sáng tự nhiên, thiếu sáng thì dùng thêm đèn.',
     },
   },
   {
     title: { en: 'Editing', vi: 'Hậu kỳ' },
     text: {
-      en: 'Selecting, colour grading and exporting for social media. Lightroom Classic and Photoshop for photos; Premiere Pro and DaVinci Resolve for video.',
-      vi: 'Lọc ảnh, chỉnh màu và xuất ảnh cho mạng xã hội. Lightroom Classic và Photoshop cho ảnh; Premiere Pro và DaVinci Resolve cho video.',
+      en: 'I select and grade photos in Lightroom and Photoshop, and edit video in Premiere Pro and DaVinci Resolve.',
+      vi: 'Lọc ảnh, chỉnh màu bằng Lightroom và Photoshop. Dựng video bằng Premiere Pro và DaVinci Resolve.',
     },
   },
   {
     title: { en: 'Online media team', vi: 'Truyền thông online' },
     text: {
-      en: 'Picking photos and posting updates with the media team while the event is still running.',
-      vi: 'Cùng đội truyền thông chọn ảnh và cập nhật nội dung ngay trong lúc sự kiện diễn ra.',
+      en: 'Picking photos and posting while the event is still going on.',
+      vi: 'Chọn ảnh và đăng bài ngay khi sự kiện đang diễn ra.',
     },
   },
 ];
 
-export const events = [
+// Newest first
+export const jobs = [
   {
     title: { en: 'Đổi Rác Lấy Quà Cần Thơ', vi: 'Đổi Rác Lấy Quà Cần Thơ' },
     meta: { en: '31/05/2026, Lưu Hữu Phước Park', vi: '31/05/2026, Công viên Lưu Hữu Phước' },
     text: {
-      en: 'A youth environment day where people trade waste for gifts. I photographed volunteers and visitors, and helped choose the photos to post.',
-      vi: 'Hoạt động môi trường của giới trẻ, đổi rác lấy quà. Tôi chụp tình nguyện viên và người dân tham gia, hỗ trợ chọn ảnh để đăng.',
+      en: 'I photographed the volunteers and the people who came to trade waste for gifts, then helped choose photos for the fan page.',
+      vi: 'Chụp tình nguyện viên và người dân đến đổi rác lấy quà, phụ chọn ảnh đăng lên fanpage.',
     },
     url: 'https://www.facebook.com/doiraclayquacantho',
   },
@@ -55,8 +56,8 @@ export const events = [
       vi: '07/02/2026, KDL Mỹ Khánh, Công viên Lưu Hữu Phước và UBND TP. Cần Thơ',
     },
     text: {
-      en: 'I took photos through the whole day and arranged the groups for their souvenir pictures at each stop.',
-      vi: 'Tôi chụp ảnh xuyên suốt cả ngày và sắp xếp đội hình chụp lưu niệm cho các nhóm ở từng điểm.',
+      en: 'I took photos all day at every stop and arranged the groups for their souvenir pictures.',
+      vi: 'Chụp ảnh cả ngày ở các điểm, sắp xếp đội hình cho từng nhóm chụp lưu niệm.',
     },
     url: 'https://www.facebook.com/xuanyeuthuongct',
   },
@@ -64,8 +65,8 @@ export const events = [
     title: { en: 'Đêm Hội Trăng Rằm', vi: 'Đêm Hội Trăng Rằm' },
     meta: { en: 'Mid-Autumn festival', vi: 'Trung Thu' },
     text: {
-      en: 'Performances and gift giving, with photos sent to the fan page during the night.',
-      vi: 'Văn nghệ, giao lưu và trao quà, ảnh được cập nhật lên fanpage ngay trong đêm hội.',
+      en: 'I photographed the performances, activities and gift giving, so the fan page had photos to post in time.',
+      vi: 'Chụp văn nghệ, giao lưu và trao quà, gửi ảnh kịp cho fanpage đăng.',
     },
     url: 'https://www.facebook.com/demhoitrangramnsmt',
   },

@@ -6,24 +6,24 @@ export const en = {
   'nav.label': 'Main',
   'nav.skills': 'Skills',
   'nav.projects': 'Projects',
-  'nav.about': 'About',
+  'nav.about': 'About me',
   'nav.photography': 'Photography',
 
   'hero.role': 'Full-stack Developer',
   'hero.lead':
-    'I build complete web applications: the screens people use, the system behind them, and the work of putting them online.',
+    'I make websites from start to finish: designing the screens, writing the part that runs behind them, and putting them online.',
   'hero.projects': 'See my project',
   'hero.contact': 'Contact me',
 
   'projects.more': 'Other projects',
   'projects.stack': 'Built with',
-  'projects.note': 'The screens are real, the data is sample data.',
+  'projects.note': 'The screens are real. The numbers in them are sample data.',
 
   'about.title': 'About me',
   'about.now':
-    'I’m a final-year Information Technology student in Cần Thơ, looking for a developer internship. I listen to what people need first, then turn it into software that is easy to use.',
+    'I’m Bảo, a final-year IT student at Nam Can Tho University. I’m looking for a developer internship.',
   'about.next':
-    'I learn new things on my own, take responsibility for my part and keep to deadlines. In the long run I want to become a senior software engineer.',
+    'I ask about the requirements before I write code. When I meet something new I look it up myself, and I finish on time. Later on I want to be a senior software engineer.',
   'about.studyLabel': 'Education',
   'about.school': 'Nam Can Tho University',
   'about.major': 'Information Technology, expected graduation in 2027',
@@ -31,28 +31,28 @@ export const en = {
   'about.language': 'VSTEP level 3 (B1), 10/2025',
   'about.certificate': 'See the certificate',
 
-  'side.title': 'I also take photos',
-  'side.text':
-    'Three years of photographing events, portraits and graduations, beside my work in software.',
+  'side.title': 'Outside of code, I take photos',
+  'side.text': 'I have been shooting events, portraits and graduations for three years.',
   'side.link': 'See my photos',
 
-  'contact.title': 'Let’s work together',
-  'contact.lead':
-    'If you are looking for a full-stack intern, or have a project to talk about, send me an email.',
+  'contact.title': 'Contact',
+  'contact.lead': 'Looking for a full-stack intern, or want to ask about a project? Just email me.',
   'contact.note': 'Ngô Gia Bảo, Cần Thơ, Vietnam.',
 
-  'media.title': 'Photos of people, events and quiet places',
+  'media.title': 'Photography and media',
   'media.lead':
-    'Software is my main work. Photography is what I have done beside it for three years: events, portraits, couples and graduations.',
-  'media.gallery': 'Selected photos',
+    'Outside of code, I have been taking photos and doing media work for three years: events, portraits, couples and graduations.',
+  'media.gallery': 'Photos',
   'media.viewer': 'Photo',
   'media.previous': 'Previous',
   'media.next': 'Next',
   'media.close': 'Close',
-  'media.skillsTitle': 'What I do on a shoot',
-  'media.eventsTitle': 'Community events in Cần Thơ',
+  'media.skillsTitle': 'What I can do',
+  'media.experienceTitle': 'Work experience',
+  'media.role': 'Photographer, online media team',
+  'media.fanpage': 'See the fan page',
   'media.contactTitle': 'Need a photographer?',
-  'media.contactLead': 'Send me the date, the place and what you want to remember.',
+  'media.contactLead': 'Email me the date, the place and the kind of photos you like.',
 
   'photos.couple': 'A laughing couple in front of a thatched kitchen, laundry on the line',
   'photos.friends': 'Four friends holding hands on graduation day',

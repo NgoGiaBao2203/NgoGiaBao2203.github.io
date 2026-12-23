@@ -8,5 +8,5 @@ mountLanguageSwitch();
 mountGallery(document.querySelector('[data-gallery]'), document.querySelector('[data-viewer]'));
 mountMediaInfo({
   skills: document.querySelector('[data-media-skills]'),
-  eventList: document.querySelector('[data-events]'),
+  experience: document.querySelector('[data-experience]'),
 });

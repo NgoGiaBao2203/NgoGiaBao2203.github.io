@@ -1,11 +1,11 @@
-import { events, mediaSkills } from '../data/media.js';
+import { jobs, mediaSkills } from '../data/media.js';
 import { el } from '../services/dom.service.js';
-import { onLanguageChange, pick } from '../services/i18n.service.js';
+import { onLanguageChange, pick, t } from '../services/i18n.service.js';
 
-export function mountMediaInfo({ skills, eventList }) {
+export function mountMediaInfo({ skills, experience }) {
   onLanguageChange(() => {
     skills.replaceChildren(...mediaSkills.map(buildSkill));
-    eventList.replaceChildren(...events.map(buildEvent));
+    experience.replaceChildren(...jobs.map(buildJob));
   });
 }
 
@@ -13,11 +13,17 @@ function buildSkill(skill) {
   return el('div', {}, el('h3', {}, pick(skill.title)), el('p', {}, pick(skill.text)));
 }
 
-function buildEvent(event) {
+function buildJob(job) {
   return el(
     'article',
-    { class: 'event' },
-    el('div', {}, el('h3', {}, pick(event.title)), el('p', { class: 'event__meta' }, pick(event.meta))),
-    el('div', {}, el('p', {}, pick(event.text)), el('a', { href: event.url }, 'Facebook')),
+    { class: 'job' },
+    el(
+      'div',
+      {},
+      el('h3', {}, pick(job.title)),
+      el('p', { class: 'job__role' }, t('media.role')),
+      el('p', { class: 'job__meta' }, pick(job.meta)),
+    ),
+    el('div', {}, el('p', {}, pick(job.text)), el('a', { href: job.url }, t('media.fanpage'))),
   );
 }

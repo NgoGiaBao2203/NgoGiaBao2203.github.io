@@ -5,63 +5,63 @@ const GITHUB = 'https://github.com/NgoGiaBao2203';
 export const mainProject = {
   title: { en: 'Coffee Shop Chain', vi: 'Coffee Shop Chain' },
   text: {
-    en: 'One website where the owner runs every coffee shop: menu, tables, orders, bills, staff and revenue. I designed it, built it and put it online by myself.',
-    vi: 'Một trang web giúp chủ quán quản lý cả chuỗi quán cà phê: thực đơn, bàn, gọi món, hóa đơn, nhân viên và doanh thu. Tôi tự thiết kế, tự lập trình và tự đưa lên mạng.',
+    en: 'For owners with more than one coffee shop. Menu, tables, orders, bills, staff and revenue are all in one place. I did everything on my own: design, code and putting it online.',
+    vi: 'Dành cho chủ quán có nhiều chi nhánh. Thực đơn, bàn, gọi món, hóa đơn, nhân viên, doanh thu đều xem ở một chỗ. Tôi làm một mình, từ thiết kế, viết code đến đưa lên mạng.',
   },
   meta: { en: 'Solo project, 07/2026 – 12/2026', vi: 'Dự án cá nhân, 07/2026 – 12/2026' },
   screens: [
     {
       name: 'chain-forecasts',
-      title: { en: 'Know what next month may bring', vi: 'Biết trước tháng sau bán được bao nhiêu' },
+      title: { en: 'Revenue forecast for the next 3 months', vi: 'Dự báo doanh thu 3 tháng tới' },
       text: {
-        en: 'The owner sees what each month earned and a forecast for the next three, for the whole chain or for a single drink. The forecast comes from my own research on 149,116 sales records.',
-        vi: 'Chủ quán xem doanh thu từng tháng và dự báo ba tháng tới, cho cả chuỗi hoặc cho từng món. Phần dự báo dựa trên nghiên cứu của chính tôi với 149.116 bản ghi bán hàng.',
+        en: 'The owner sees revenue month by month and a forecast for the next 3 months, for the whole chain or for one drink. I built it from my own research, using 149,116 rows of sales data.',
+        vi: 'Chủ quán xem được doanh thu từng tháng và dự báo cho 3 tháng tới, tính cả chuỗi hoặc từng món. Phần này tôi làm từ nghiên cứu của mình, dùng 149.116 dòng dữ liệu bán hàng.',
       },
     },
     {
       name: 'chain-tables',
-      title: { en: 'See every table at a glance', vi: 'Nhìn là biết bàn nào còn trống' },
+      title: { en: 'See which tables are free', vi: 'Nhìn là biết bàn nào còn trống' },
       text: {
-        en: 'Green is free, red is taken, yellow is reserved. A table frees itself once its bill is paid.',
-        vi: 'Xanh là trống, đỏ là có khách, vàng là đã đặt trước. Thanh toán xong, bàn tự chuyển về trống.',
+        en: 'Green is free, red is taken, yellow is reserved. When the guests have paid, the table goes back to free.',
+        vi: 'Xanh là trống, đỏ là có khách, vàng là đặt trước. Khách trả tiền xong, bàn tự về trống.',
       },
     },
     {
       name: 'chain-invoices',
-      title: { en: 'No bill gets lost', vi: 'Không sót một hóa đơn nào' },
+      title: { en: 'Bills are easy to check', vi: 'Hóa đơn dễ kiểm tra' },
       text: {
-        en: 'Who made it, for which table, paid or not. Once a bill is paid or cancelled, nobody can change it.',
-        vi: 'Ai tạo, bàn nào, đã thanh toán hay chưa. Hóa đơn đã thanh toán hoặc đã hủy thì không ai sửa được nữa.',
+        en: 'You can see who made it, for which table, and whether it is paid. Once paid or cancelled, it can no longer be edited.',
+        vi: 'Xem được ai lập, bàn nào, trả tiền chưa. Hóa đơn đã thanh toán hoặc đã hủy thì không sửa được nữa.',
       },
     },
   ],
   phone: {
-    title: { en: 'Made for the phone too', vi: 'Dùng tốt cả trên điện thoại' },
+    title: { en: 'It works on phones too', vi: 'Dùng được trên điện thoại' },
     text: {
-      en: 'Staff take orders at the table. The owner checks the shops from anywhere.',
-      vi: 'Nhân viên gọi món ngay tại bàn. Chủ quán theo dõi các quán từ bất cứ đâu.',
+      en: 'Staff take orders at the table. The owner can check from anywhere.',
+      vi: 'Nhân viên gọi món tại bàn. Chủ quán đi đâu cũng xem được.',
     },
   },
   points: [
     {
       title: { en: 'Owner', vi: 'Chủ quán' },
       text: {
-        en: 'Sees every branch, its revenue, its staff and the forecast.',
-        vi: 'Xem mọi chi nhánh, doanh thu, nhân viên và dự báo.',
+        en: 'Sees all branches, revenue, staff and the forecast.',
+        vi: 'Xem hết các chi nhánh, doanh thu, nhân viên và dự báo.',
       },
     },
     {
       title: { en: 'Manager', vi: 'Quản lý' },
       text: {
-        en: 'Runs one branch: menu, tables, staff and daily revenue.',
-        vi: 'Điều hành một chi nhánh: thực đơn, bàn, nhân viên và doanh thu.',
+        en: 'Looks after one branch: menu, tables, staff, revenue.',
+        vi: 'Lo một chi nhánh: thực đơn, bàn, nhân viên, doanh thu.',
       },
     },
     {
       title: { en: 'Staff', vi: 'Nhân viên' },
       text: {
-        en: 'Take orders, collect payment and look after the tables.',
-        vi: 'Gọi món, thu tiền và theo dõi bàn.',
+        en: 'Takes orders, takes payment, updates the tables.',
+        vi: 'Gọi món, thu tiền, cập nhật bàn.',
       },
     },
   ],
@@ -76,8 +76,8 @@ export const otherProjects = [
   {
     title: { en: 'E-Coffee', vi: 'E-Coffee' },
     text: {
-      en: 'Orders, menu, accounts and revenue for a single coffee shop.',
-      vi: 'Đơn hàng, thực đơn, tài khoản và doanh thu cho một quán cà phê.',
+      en: 'Orders, menu, accounts and revenue for one coffee shop.',
+      vi: 'Quản lý đơn hàng, thực đơn, tài khoản và doanh thu cho một quán.',
     },
     meta: 'ASP.NET Core, 03/2026',
     url: `${GITHUB}/coffee_shop_management_system`,
@@ -85,8 +85,8 @@ export const otherProjects = [
   {
     title: { en: 'Todo List', vi: 'Todo List' },
     text: {
-      en: 'A Windows app for sorting daily tasks into groups.',
-      vi: 'Ứng dụng Windows giúp sắp xếp công việc hằng ngày theo nhóm.',
+      en: 'A Windows app for writing down tasks and grouping them.',
+      vi: 'Ứng dụng Windows để ghi việc cần làm và chia theo nhóm.',
     },
     meta: 'C#, 12/2025',
     url: `${GITHUB}/WinForms_Todo-List`,

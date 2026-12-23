@@ -3,8 +3,8 @@ export const skills = [
   {
     name: { en: 'Frontend', vi: 'Frontend' },
     text: {
-      en: 'What people see and tap: web pages that look right on computers and phones.',
-      vi: 'Phần người dùng nhìn thấy và bấm vào: trang web hiển thị đẹp trên cả máy tính lẫn điện thoại.',
+      en: 'What you see and tap when you open a website, on a computer or a phone.',
+      vi: 'Phần bạn thấy và bấm khi mở một trang web, trên máy tính hay điện thoại.',
     },
     items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS', 'Ant Design'],
     large: true,
@@ -12,25 +12,28 @@ export const skills = [
   {
     name: { en: 'Backend', vi: 'Backend' },
     text: {
-      en: 'What runs behind: accounts, permissions, orders, payments and reports.',
-      vi: 'Phần xử lý phía sau: tài khoản, phân quyền, đơn hàng, thanh toán và báo cáo.',
+      en: 'The part that runs behind: login, permissions, orders, payment, reports.',
+      vi: 'Phần chạy phía sau: đăng nhập, phân quyền, đơn hàng, thanh toán, báo cáo.',
     },
     items: ['Java', 'Spring Boot', 'C#', 'ASP.NET Core', 'MyBatis', 'Entity Framework Core'],
     large: true,
   },
   {
     name: { en: 'Databases', vi: 'Cơ sở dữ liệu' },
-    text: { en: 'Where the information is kept.', vi: 'Nơi lưu giữ thông tin.' },
+    text: { en: 'Where the data is stored.', vi: 'Nơi lưu dữ liệu.' },
     items: ['PostgreSQL', 'SQL Server', 'MySQL'],
   },
   {
-    name: { en: 'Going online', vi: 'Đưa lên mạng' },
-    text: { en: 'Making the product available to everyone.', vi: 'Để mọi người truy cập và sử dụng được.' },
+    name: { en: 'Deployment', vi: 'Triển khai' },
+    text: {
+      en: 'Putting the site online and keeping it updated.',
+      vi: 'Đưa trang web lên mạng và cập nhật phiên bản mới.',
+    },
     items: ['Docker', 'GitHub Actions', 'Azure', 'Linux'],
   },
   {
-    name: { en: 'Design and teamwork', vi: 'Thiết kế và làm việc nhóm' },
-    text: { en: 'Drawing screens and sharing work.', vi: 'Vẽ giao diện và chia sẻ công việc.' },
+    name: { en: 'Tools', vi: 'Công cụ' },
+    text: { en: 'What I use every day.', vi: 'Những thứ tôi dùng hằng ngày.' },
     items: ['Figma', 'Git', 'GitHub', 'Postman', 'Claude', 'GitHub Copilot'],
   },
 ];
