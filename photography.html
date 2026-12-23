@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photography, Ngô Gia Bảo</title>
+    <meta
+      name="description"
+      content="Event, portrait, couple and graduation photography by Ngô Gia Bảo in Cần Thơ, Vietnam."
+    />
+    <meta name="theme-color" content="#21402f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Photography, Ngô Gia Bảo" />
+    <meta property="og:url" content="https://ngogiabao2203.github.io/photography.html" />
+    <meta property="og:image" content="https://ngogiabao2203.github.io/assets/img/share-photography.jpg" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="assets/css/base/fonts.css" />
+    <link rel="stylesheet" href="assets/css/base/tokens.css" />
+    <link rel="stylesheet" href="assets/css/base/base.css" />
+    <link rel="stylesheet" href="assets/css/layout/layout.css" />
+    <link rel="stylesheet" href="assets/css/layout/header.css" />
+    <link rel="stylesheet" href="assets/css/layout/footer.css" />
+    <link rel="stylesheet" href="assets/css/components/button.css" />
+    <link rel="stylesheet" href="assets/css/components/gallery.css" />
+    <link rel="stylesheet" href="assets/css/pages/photography.css" />
+    <script type="module" src="assets/js/pages/photography.page.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-header__name" href="index.html">Ngô Gia Bảo</a>
+        <nav class="site-nav" aria-label="Main" data-i18n-label="nav.label">
+          <a href="index.html#experience" data-i18n="nav.experience">Experience</a>
+          <a href="index.html#projects" data-i18n="nav.projects">Projects</a>
+          <a href="index.html#skills" data-i18n="nav.skills">Skills</a>
+          <a href="photography.html" aria-current="page" data-i18n="nav.photography">Photography</a>
+        </nav>
+        <div class="language" role="group" aria-label="Language" data-i18n-label="common.language">
+          <button type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button type="button" data-language="vi" aria-pressed="false" aria-label="Tiếng Việt">VI</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="cover">
+        <div class="cover__grid">
+          <div class="cover__text">
+            <h1 data-i18n="media.title">Photos of people, events and quiet places</h1>
+            <p data-i18n="media.lead">
+              Software is my main work. Photography is what I have done beside it for three years:
+              events, portraits, couples and graduations.
+            </p>
+          </div>
+          <img
+            class="cover__image"
+            src="assets/img/photos/couple-1280.webp"
+            srcset="assets/img/photos/couple-640.webp 640w, assets/img/photos/couple-1280.webp 1280w, assets/img/photos/couple-2000.webp 2000w"
+            sizes="(min-width: 960px) 60vw, 100vw"
+            width="1280"
+            height="854"
+            alt="A laughing couple in front of a thatched kitchen, laundry on the line"
+            data-i18n-alt="photos.couple"
+          />
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="gallery-title">
+        <div class="container">
+          <h2 class="visually-hidden" id="gallery-title" data-i18n="media.gallery">Selected photos</h2>
+          <ul class="gallery" data-gallery></ul>
+        </div>
+      </section>
+
+      <section class="section media-skills">
+        <div class="container">
+          <div class="section__intro">
+            <h2 data-i18n="media.skillsTitle">What I do on a shoot</h2>
+          </div>
+          <div class="media-skills__grid" data-media-skills></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__intro">
+            <h2 data-i18n="media.eventsTitle">Community events in Cần Thơ</h2>
+            <p data-i18n="media.eventsLead">
+              I joined the online media teams of these programmes as a photographer.
+            </p>
+          </div>
+          <div data-events></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div>
+            <h2 data-i18n="media.contactTitle">Need a photographer?</h2>
+            <p class="contact__lead" data-i18n="media.contactLead">
+              Send me the date, the place and what you want to remember.
+            </p>
+          </div>
+          <ul class="contact__links">
+            <li><span>Email</span><a href="mailto:giabaongo75@gmail.com">giabaongo75@gmail.com</a></li>
+          </ul>
+        </div>
+        <p class="contact__note" data-i18n="contact.note">
+          Ngô Gia Bảo, Cần Thơ, Vietnam. Built with plain HTML, CSS and JavaScript.
+        </p>
+      </div>
+    </footer>
+
+    <dialog class="viewer" data-viewer aria-label="Photo" data-i18n-label="media.viewer"></dialog>
+  </body>
+</html>
