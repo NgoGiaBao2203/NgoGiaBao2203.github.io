@@ -1,14 +1,14 @@
 /* One neutral ground, one brand colour. Change --brand and --accent to recolour the site. */
 :root {
   --ground: #ffffff;
-  --wash: #f3f5f4;
-  --ink: #111715;
-  --ink-soft: #5a6561;
-  --line: #dfe4e1;
-  --brand: #12382b;
+  --wash: #f3f5f8;
+  --ink: #11151c;
+  --ink-soft: #59616e;
+  --line: #dfe3ea;
+  --brand: #14233f;
   --on-brand: #ffffff;
-  --on-brand-soft: #b4cdc1;
-  --accent: #14704c;
+  --on-brand-soft: #b7c4dd;
+  --accent: #2450a8;
 
   /* Type */
   --font: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
