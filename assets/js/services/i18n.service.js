@@ -49,7 +49,8 @@ export function initLanguage() {
 
 function translatePage() {
   document.querySelectorAll('[data-i18n]').forEach((node) => {
-    node.textContent = t(node.dataset.i18n);
+    // An older cached dictionary may miss a new key: keep the text already in the HTML
+    node.textContent = DICTIONARIES[current][node.dataset.i18n] ?? node.textContent;
   });
   document.querySelectorAll('[data-i18n-label]').forEach((node) => {
     node.setAttribute('aria-label', t(node.dataset.i18nLabel));
