@@ -14,8 +14,8 @@ export const mainProject = {
       name: 'chain-forecasts',
       title: { en: 'Know what next month may bring', vi: 'Biết trước tháng sau bán được bao nhiêu' },
       text: {
-        en: 'The owner sees what each month earned and a forecast for the next three, for the whole chain or for a single drink.',
-        vi: 'Chủ quán xem doanh thu từng tháng và dự báo ba tháng tới, cho cả chuỗi hoặc cho từng món.',
+        en: 'The owner sees what each month earned and a forecast for the next three, for the whole chain or for a single drink. The forecast comes from my own research on 149,116 sales records.',
+        vi: 'Chủ quán xem doanh thu từng tháng và dự báo ba tháng tới, cho cả chuỗi hoặc cho từng món. Phần dự báo dựa trên nghiên cứu của chính tôi với 149.116 bản ghi bán hàng.',
       },
     },
     {
@@ -65,7 +65,7 @@ export const mainProject = {
       },
     },
   ],
-  stack: 'React, TypeScript, Java Spring Boot, PostgreSQL, Docker, Azure',
+  stack: 'React, TypeScript, Java Spring Boot, PostgreSQL, ARIMA, XGBoost, Docker, Azure',
   links: [
     { label: { en: 'Frontend code', vi: 'Mã nguồn frontend' }, url: `${GITHUB}/coffee-shop-fe/tree/develop` },
     { label: { en: 'Backend code', vi: 'Mã nguồn backend' }, url: `${GITHUB}/coffee-shop-be/tree/develop` },
@@ -81,35 +81,6 @@ export const otherProjects = [
     },
     meta: 'ASP.NET Core, 03/2026',
     url: `${GITHUB}/coffee_shop_management_system`,
-  },
-  {
-    title: { en: 'Coffee sales forecast', vi: 'Dự báo doanh số quán cà phê' },
-    text: {
-      en: 'A research report on predicting drink sales from 149,116 sales records.',
-      vi: 'Báo cáo nghiên cứu dự báo doanh số từng món từ 149.116 bản ghi bán hàng.',
-    },
-    meta: 'ARIMA, XGBoost, 10/2026',
-  },
-  {
-    title: { en: 'Campus Event Manager', vi: 'Quản lý sự kiện trong trường' },
-    text: {
-      en: 'University events, who signed up and who attended.',
-      vi: 'Sự kiện của trường, ai đã đăng ký và ai đã tham gia.',
-    },
-    meta: 'Java Swing, 11/2026',
-  },
-  {
-    title: { en: 'Subscription Reminder', vi: 'Nhắc gia hạn dịch vụ' },
-    text: {
-      en: 'Reminds you before a monthly service renews.',
-      vi: 'Nhắc bạn trước khi các gói dịch vụ định kỳ đến hạn.',
-    },
-    meta: 'Python, 10/2026',
-  },
-  {
-    title: { en: 'Healmind', vi: 'Healmind' },
-    text: { en: 'A website about mental health.', vi: 'Trang web về sức khỏe tinh thần.' },
-    meta: 'ASP.NET Core, 05/2026',
   },
   {
     title: { en: 'Todo List', vi: 'Todo List' },

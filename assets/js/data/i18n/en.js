@@ -29,6 +29,7 @@ export const en = {
   'about.major': 'Information Technology, expected graduation in 2027',
   'about.languageLabel': 'English',
   'about.language': 'VSTEP level 3 (B1), 10/2025',
+  'about.certificate': 'See the certificate',
 
   'side.title': 'I also take photos',
   'side.text':

@@ -29,6 +29,7 @@ export const vi = {
   'about.major': 'Công nghệ Thông tin, dự kiến tốt nghiệp năm 2027',
   'about.languageLabel': 'Tiếng Anh',
   'about.language': 'VSTEP bậc 3 (B1), 10/2025',
+  'about.certificate': 'Xem chứng chỉ',
 
   'side.title': 'Tôi cũng chụp ảnh',
   'side.text': 'Ba năm chụp sự kiện, chân dung và kỷ yếu, song song với công việc lập trình.',
