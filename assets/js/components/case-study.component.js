@@ -41,7 +41,7 @@ function buildTop(project) {
 function buildCover(screen) {
   return el(
     'div',
-    { class: 'case__cover' },
+    {},
     buildScreen(screen, '(min-width: 1300px) 1216px, 92vw'),
     el('div', { class: 'case__caption' }, el('h3', {}, pick(screen.title)), el('p', {}, pick(screen.text))),
   );

@@ -1,14 +1,18 @@
-/* One neutral ground, one brand colour. Change --brand and --accent to recolour the site. */
+/*
+ * White ground, near-black text, one orange.
+ * --brand fills shapes and carries dark text. --accent is a deeper orange that stays readable as text on white;
+ * --accent-large is brighter and only for large text.
+ */
 :root {
   --ground: #ffffff;
-  --wash: #f3f5f8;
-  --ink: #11151c;
-  --ink-soft: #59616e;
-  --line: #dfe3ea;
-  --brand: #14233f;
-  --on-brand: #ffffff;
-  --on-brand-soft: #b7c4dd;
-  --accent: #2450a8;
+  --wash: #f5f5f4;
+  --ink: #1a1614;
+  --ink-soft: #625c58;
+  --line: #e4e1de;
+  --brand: #ff7a1a;
+  --on-brand: #1a1614;
+  --accent: #cc4700;
+  --accent-large: #e85d04;
 
   /* Type */
   --font: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
@@ -21,7 +25,7 @@
 
   /* Shape */
   --radius: 0.75rem;
-  --shadow: 0 2rem 4rem -1.5rem rgb(17 23 21 / 38%);
+  --shadow: 0 2rem 4rem -1.5rem rgb(26 22 20 / 30%);
 
   /* Space */
   --gutter: clamp(1.125rem, 4vw, 3rem);

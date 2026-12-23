@@ -1,9 +1,7 @@
-/* The main project. The first screen hangs over the bottom edge of the brand block. */
+/* The main project */
 .case__top {
   padding-top: clamp(4rem, 8vw, 7rem);
-  padding-bottom: clamp(7rem, 22vw, 19rem);
-  background: var(--brand);
-  color: var(--on-brand);
+  padding-bottom: clamp(2rem, 4vw, 3.5rem);
 }
 
 .case__head {
@@ -21,12 +19,8 @@
 
 .case__head .case__meta {
   margin-top: 1rem;
-  color: var(--on-brand-soft);
+  color: var(--ink-soft);
   font-size: var(--text-body);
-}
-
-.case__cover {
-  margin-top: calc(-1 * clamp(4.5rem, 19vw, 16rem));
 }
 
 .case__screen {
@@ -67,13 +61,13 @@
   margin-top: clamp(4rem, 9vw, 8rem);
   padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 5vw, 4.5rem) 0;
   border-radius: calc(var(--radius) * 1.5);
-  background: var(--wash);
+  background: var(--brand);
+  color: var(--on-brand);
   overflow: hidden;
 }
 
 .case__phones p {
   margin-top: 0.75rem;
-  color: var(--ink-soft);
   font-size: var(--text-lead);
 }
 
@@ -107,7 +101,7 @@
 
 .case__points div {
   padding-top: 1.35rem;
-  border-top: 3px solid var(--brand);
+  border-top: 1px solid var(--line);
 }
 
 .case__points h3 {

@@ -1,27 +1,19 @@
 .contact {
   padding-block: clamp(4rem, 8vw, 7.5rem) 2rem;
-  background: var(--brand);
-  color: var(--on-brand);
-}
-
-.contact a {
-  color: inherit;
-}
-
-.contact :focus-visible {
-  outline-color: var(--on-brand);
+  border-top: 1px solid var(--line);
 }
 
 .contact__lead {
   max-width: 36rem;
   margin-top: 1.25rem;
-  color: var(--on-brand-soft);
+  color: var(--ink-soft);
   font-size: var(--text-lead);
 }
 
 .contact__email {
   display: inline-block;
   margin-top: clamp(2rem, 4vw, 3.25rem);
+  color: var(--accent-large);
   font-size: clamp(1.35rem, 0.6rem + 3.6vw, 3.25rem);
   font-weight: 600;
   letter-spacing: -0.03em;
@@ -38,8 +30,8 @@
   gap: 0.5rem 2rem;
   margin-top: clamp(3rem, 7vw, 6rem);
   padding-top: 1.25rem;
-  border-top: 1px solid rgb(255 255 255 / 20%);
-  color: var(--on-brand-soft);
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
 }
 
 .contact__bottom ul {
@@ -51,6 +43,6 @@
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  color: var(--on-brand);
+  color: var(--ink);
   font-weight: 600;
 }

@@ -50,7 +50,7 @@ export const vi = {
   'media.skillsTitle': 'Tôi làm được gì',
   'media.experienceTitle': 'Kinh nghiệm làm việc',
   'media.experienceLead':
-    'Tôi cộng tác với Tạp chí Gia đình Việt Nam tại Cần Thơ được 3 năm, chụp ảnh và làm truyền thông online cho 3 sự kiện tổ chức mỗi năm một lần.',
+    'Tôi cộng tác với Tạp chí Gia đình Việt Nam tại Cần Thơ được 3 năm, chụp ảnh và làm truyền thông online cho 3 sự kiện tổ chức mỗi năm một lần. Đây là việc báo chí nên cần ảnh nhanh: chụp xong tôi lọc, chỉnh và trả ảnh ngay trong ngày.',
   'media.fanpage': 'Xem fanpage',
   'media.contactTitle': 'Bạn cần người chụp ảnh?',
   'media.contactLead': 'Gửi tôi ngày chụp, địa điểm và kiểu ảnh bạn thích.',

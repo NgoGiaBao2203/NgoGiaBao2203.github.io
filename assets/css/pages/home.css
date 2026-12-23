@@ -16,7 +16,7 @@
 .hero h1 span {
   display: block;
   margin-top: 0.45em;
-  color: var(--accent);
+  color: var(--accent-large);
   font-size: 0.42em;
   font-weight: 600;
   letter-spacing: -0.03em;

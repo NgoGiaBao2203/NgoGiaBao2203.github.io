@@ -49,7 +49,7 @@ export const en = {
   'media.skillsTitle': 'What I can do',
   'media.experienceTitle': 'Work experience',
   'media.experienceLead':
-    'For three years I have worked with Vietnam Family Magazine (Tạp chí Gia đình Việt Nam) in Cần Thơ, taking photos and doing online media for three events it holds every year.',
+    'For three years I have worked with Vietnam Family Magazine (Tạp chí Gia đình Việt Nam) in Cần Thơ, taking photos and doing online media for three events it holds every year. It is press work, so photos are needed fast: I select, edit and deliver them the same day.',
   'media.fanpage': 'See the fan page',
   'media.contactTitle': 'Need a photographer?',
   'media.contactLead': 'Email me the date, the place and the kind of photos you like.',

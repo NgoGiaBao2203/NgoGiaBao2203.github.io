@@ -39,7 +39,6 @@
 .skill--large ul {
   gap: 0.15rem 1.5rem;
   margin-top: 1.35rem;
-  color: var(--accent);
   font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.65rem);
   letter-spacing: -0.02em;
 }
