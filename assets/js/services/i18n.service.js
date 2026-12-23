@@ -2,7 +2,7 @@ import { en } from '../data/i18n/en.js';
 import { vi } from '../data/i18n/vi.js';
 
 const DICTIONARIES = { en, vi };
-const DEFAULT_LANGUAGE = 'en';
+const DEFAULT_LANGUAGE = 'vi';
 const STORAGE_KEY = 'portfolio.language';
 
 const listeners = [];
@@ -40,10 +40,9 @@ export function setLanguage(language) {
   listeners.forEach((render) => render());
 }
 
-/** Saved choice first, then the browser language */
+/** The visitor's saved choice, otherwise Vietnamese */
 export function initLanguage() {
-  const browserLanguage = navigator.language.toLowerCase().startsWith('vi') ? 'vi' : DEFAULT_LANGUAGE;
-  current = readLanguage() ?? browserLanguage;
+  current = readLanguage() ?? DEFAULT_LANGUAGE;
   document.documentElement.lang = current;
   translatePage();
 }

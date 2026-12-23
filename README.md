@@ -2,7 +2,7 @@
 
 Personal site of a full-stack developer: skills and projects on the main page, photography
 on a second page. Written for readers who do not code.
-Plain HTML, CSS and JavaScript (ES modules), no build step. English and Vietnamese.
+Plain HTML, CSS and JavaScript (ES modules), no build step. Vietnamese by default, English with the EN button.
 
 Live site: https://ngogiabao2203.github.io/
 
