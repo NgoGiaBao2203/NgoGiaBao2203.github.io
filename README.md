@@ -46,6 +46,7 @@ Imports go one way: `pages` → `components` → `services` → `data`.
 | Main project and other projects | `assets/js/data/projects.js` |
 | Skills | `assets/js/data/skills.js` |
 | Photos and events | `assets/js/data/media.js` |
+| Event pictures | `assets/img/events/` (keep the file names) |
 | Headings and buttons | `assets/js/data/i18n/en.js` and `vi.js` (same keys in both) |
 | Colours, type, spacing | `assets/css/base/tokens.css` (`--brand` and `--accent` recolour the whole site) |
 

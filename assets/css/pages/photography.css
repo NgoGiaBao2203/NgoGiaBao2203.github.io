@@ -68,19 +68,25 @@
   font-size: var(--text-lead);
 }
 
-.job {
+.jobs {
   display: grid;
-  gap: 0.5rem 3rem;
-  padding-block: 1.6rem;
-  border-top: 1px solid var(--line);
+  gap: 2.5rem clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.job img {
+  width: 100%;
+  aspect-ratio: 698 / 330;
+  border-radius: var(--radius);
+  object-fit: cover;
 }
 
 .job h3 {
+  margin-top: 1.1rem;
   font-size: 1.25rem;
 }
 
 .job__meta {
-  margin-top: 0.25rem;
+  margin-block: 0.25rem 0.6rem;
   color: var(--ink-soft);
 }
 
@@ -92,7 +98,7 @@
 }
 
 @media (min-width: 800px) {
-  .job {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  .jobs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

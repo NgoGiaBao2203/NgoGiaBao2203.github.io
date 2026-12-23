@@ -38,15 +38,16 @@ export const mediaSkills = [
   },
 ];
 
-// Newest first
+// Newest first. To change a picture, replace assets/img/events/<image>.webp (698 x 330 or the same ratio).
 export const jobs = [
   {
     title: { en: 'Đêm Hội Trăng Rằm', vi: 'Đêm Hội Trăng Rằm' },
-    meta: { en: '09/2026, Lưu Hữu Phước Park', vi: '09/2026, Công viên Lưu Hữu Phước' },
+    meta: { en: '20/09/2026, Lưu Hữu Phước Park', vi: '20/09/2026, Công viên Lưu Hữu Phước' },
     text: {
       en: 'I photographed the performances, activities and gift giving, so the fan page had photos to post in time.',
       vi: 'Chụp văn nghệ, giao lưu và trao quà, gửi ảnh kịp cho fanpage đăng.',
     },
+    image: 'dem-hoi-trang-ram',
     url: 'https://www.facebook.com/demhoitrangramnsmt',
   },
   {
@@ -56,6 +57,7 @@ export const jobs = [
       en: 'I photographed the volunteers and the people who came to trade waste for gifts, then helped choose photos for the fan page.',
       vi: 'Chụp tình nguyện viên và người dân đến đổi rác lấy quà, phụ chọn ảnh đăng lên fanpage.',
     },
+    image: 'doi-rac-lay-qua',
     url: 'https://www.facebook.com/doiraclayquacantho',
   },
   {
@@ -68,6 +70,7 @@ export const jobs = [
       en: 'I took photos all day at every stop and arranged the groups for their souvenir pictures.',
       vi: 'Chụp ảnh cả ngày ở các điểm, sắp xếp đội hình cho từng nhóm chụp lưu niệm.',
     },
+    image: 'xuan-yeu-thuong',
     url: 'https://www.facebook.com/xuanyeuthuongct',
   },
 ];

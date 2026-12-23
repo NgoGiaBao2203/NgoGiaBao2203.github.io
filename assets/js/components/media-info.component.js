@@ -17,12 +17,16 @@ function buildJob(job) {
   return el(
     'article',
     { class: 'job' },
-    el(
-      'div',
-      {},
-      el('h3', {}, pick(job.title)),
-      el('p', { class: 'job__meta' }, pick(job.meta)),
-    ),
-    el('div', {}, el('p', {}, pick(job.text)), el('a', { href: job.url }, t('media.fanpage'))),
+    el('img', {
+      src: `assets/img/events/${job.image}.webp`,
+      width: 698,
+      height: 330,
+      alt: pick(job.title),
+      loading: 'lazy',
+    }),
+    el('h3', {}, pick(job.title)),
+    el('p', { class: 'job__meta' }, pick(job.meta)),
+    el('p', {}, pick(job.text)),
+    el('a', { href: job.url }, t('media.fanpage')),
   );
 }
