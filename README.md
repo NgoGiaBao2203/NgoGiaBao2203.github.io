@@ -1,6 +1,7 @@
 # Portfolio of Ngô Gia Bảo
 
-Personal site: software development on the main page, photography on a second page.
+Personal site of a full-stack developer: skills and projects on the main page, photography
+on a second page. Written for readers who do not code.
 Plain HTML, CSS and JavaScript (ES modules), no build step. English and Vietnamese.
 
 Live site: https://ngogiabao2203.github.io/
@@ -28,11 +29,11 @@ assets/
 │   ├── components/     One file per component
 │   └── pages/          Rules used by one page only
 ├── js/
-│   ├── data/           Content only: projects, skills, experience, media, i18n
-│   ├── services/       Logic without layout: i18n, invoice rules, DOM helper
+│   ├── data/           Content only: projects, skills, media, i18n
+│   ├── services/       Logic without layout: i18n, DOM helper
 │   ├── components/     Read data and services, build the interface
 │   └── pages/          Entry point of each page, mounts its components
-├── fonts/              Self-hosted fonts with their licences
+├── fonts/              Self-hosted Be Vietnam Pro and its licence
 └── img/                WebP images in several sizes
 ```
 
@@ -43,18 +44,10 @@ Imports go one way: `pages` → `components` → `services` → `data`.
 | What | Where |
 | :--- | :--- |
 | Projects | `assets/js/data/projects.js` |
-| Work experience | `assets/js/data/experience.js` |
 | Skills | `assets/js/data/skills.js` |
 | Photos and events | `assets/js/data/media.js` |
 | Headings and buttons | `assets/js/data/i18n/en.js` and `vi.js` (same keys in both) |
 | Colours, type, spacing | `assets/css/base/tokens.css` |
-
-## The invoice demo
-
-`assets/js/services/invoice.service.js` repeats the rules of `InvoiceValidator`,
-`InvoiceStatusChanger` and `PrintInvoiceServiceImpl` in
-[coffee-shop-be](https://github.com/NgoGiaBao2203/coffee-shop-be/tree/develop).
-It uses sample data and sends no request.
 
 ## Branches
 

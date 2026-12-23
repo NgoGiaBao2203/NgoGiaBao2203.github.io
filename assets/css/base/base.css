@@ -14,7 +14,7 @@ body {
   margin: 0;
   background: var(--ground);
   color: var(--ink);
-  font: 400 var(--text-body) / 1.65 var(--font-body);
+  font: 400 var(--text-body) / 1.7 var(--font);
   overflow-x: clip;
 }
 
@@ -38,18 +38,13 @@ ol {
 
 h1,
 h2,
-h3 {
-  font-family: var(--font-display);
-  font-stretch: 112%;
+h3,
+h4 {
+  margin: 0;
   font-weight: 700;
-  line-height: 1.14;
-  letter-spacing: -0.015em;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
   text-wrap: balance;
-}
-
-h1 {
-  font-size: var(--text-h1);
-  letter-spacing: -0.028em;
 }
 
 h2 {
@@ -60,6 +55,11 @@ h3 {
   font-size: var(--text-h3);
 }
 
+h4 {
+  font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -67,7 +67,7 @@ img {
 }
 
 a {
-  color: var(--pine);
+  color: var(--forest);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
@@ -83,13 +83,13 @@ button {
 }
 
 :focus-visible {
-  outline: 3px solid var(--roast);
+  outline: 3px solid var(--camel);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--pine);
-  color: var(--paper);
+  background: var(--forest);
+  color: var(--white);
 }
 
 .skip-link {
@@ -97,7 +97,7 @@ button {
   inset: 0 auto auto 0;
   z-index: 20;
   padding: 0.75rem 1.25rem;
-  background: var(--paper);
+  background: var(--white);
   transform: translateY(-110%);
 }
 

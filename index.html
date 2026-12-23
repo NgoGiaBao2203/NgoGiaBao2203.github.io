@@ -3,17 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ngô Gia Bảo, software developer</title>
+    <title>Ngô Gia Bảo, full-stack developer</title>
     <meta
       name="description"
-      content="Portfolio of Ngô Gia Bảo, a final-year IT student in Cần Thơ who builds backends with Java Spring Boot and ASP.NET Core."
+      content="Portfolio of Ngô Gia Bảo, a full-stack developer in Cần Thơ, Vietnam: web applications from the interface to the server."
     />
-    <meta name="theme-color" content="#21402f" />
+    <meta name="theme-color" content="#fefefb" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Ngô Gia Bảo, software developer" />
+    <meta property="og:title" content="Ngô Gia Bảo, full-stack developer" />
     <meta
       property="og:description"
-      content="Backends with Java Spring Boot and ASP.NET Core. Final-year IT student in Cần Thơ, Vietnam."
+      content="Web applications from the interface to the server. Cần Thơ, Vietnam."
     />
     <meta property="og:url" content="https://ngogiabao2203.github.io/" />
     <meta property="og:image" content="https://ngogiabao2203.github.io/assets/img/share.jpg" />
@@ -25,8 +25,8 @@
     <link rel="stylesheet" href="assets/css/layout/layout.css" />
     <link rel="stylesheet" href="assets/css/layout/header.css" />
     <link rel="stylesheet" href="assets/css/layout/footer.css" />
-    <link rel="stylesheet" href="assets/css/components/button.css" />
-    <link rel="stylesheet" href="assets/css/components/invoice-demo.css" />
+    <link rel="stylesheet" href="assets/css/components/controls.css" />
+    <link rel="stylesheet" href="assets/css/components/skills.css" />
     <link rel="stylesheet" href="assets/css/components/project.css" />
     <link rel="stylesheet" href="assets/css/pages/home.css" />
     <script type="module" src="assets/js/pages/home.page.js"></script>
@@ -36,11 +36,11 @@
 
     <header class="site-header">
       <div class="container site-header__inner">
-        <a class="site-header__name" href="index.html" aria-current="page">Ngô Gia Bảo</a>
+        <a class="site-header__name" href="index.html">Ngô Gia Bảo</a>
         <nav class="site-nav" aria-label="Main" data-i18n-label="nav.label">
-          <a href="#experience" data-i18n="nav.experience">Experience</a>
-          <a href="#projects" data-i18n="nav.projects">Projects</a>
           <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#about" data-i18n="nav.about">About</a>
           <a href="photography.html" data-i18n="nav.photography">Photography</a>
         </nav>
         <div class="language" role="group" aria-label="Language" data-i18n-label="common.language">
@@ -54,57 +54,43 @@
       <section class="hero">
         <div class="container hero__grid">
           <div class="hero__text">
-            <h1 data-i18n="hero.title">I’m Ngô Gia Bảo, a software developer focused on the backend.</h1>
+            <p class="hero__hello" data-i18n="hero.hello">Hello, I’m</p>
+            <h1>Ngô Gia Bảo <span data-i18n="hero.role">Full-stack Developer</span></h1>
             <p class="hero__lead" data-i18n="hero.lead">
-              I build APIs with Java Spring Boot and ASP.NET Core, and the React interface when a
-              project needs one. I’m a final-year IT student in Cần Thơ, looking for a Backend
-              Developer internship.
+              I build complete web applications: the screens people use, the system behind them, and
+              the work of putting them online.
             </p>
             <div class="hero__actions">
               <a class="button button--primary" href="#projects" data-i18n="hero.projects">See my projects</a>
-              <a class="button" href="mailto:giabaongo75@gmail.com" data-i18n="hero.email">Email me</a>
+              <a class="button" href="#contact" data-i18n="hero.contact">Contact me</a>
             </div>
           </div>
-          <div class="hero__receipt" data-receipt></div>
+          <div class="hero__portrait">
+            <img
+              src="assets/img/bao-717.webp"
+              srcset="assets/img/bao-480.webp 480w, assets/img/bao-717.webp 717w"
+              sizes="(min-width: 480px) 24.5rem, 90vw"
+              width="717"
+              height="831"
+              alt="Ngô Gia Bảo"
+            />
+          </div>
         </div>
       </section>
 
-      <section class="request" aria-labelledby="request-title">
-        <div class="container">
-          <div class="request__controls">
-            <div>
-              <h2 class="request__title" id="request-title" data-i18n="request.title">
-                Try to pay this bill
-              </h2>
-              <p class="request__help" data-i18n="request.help">
-                Pick who is asking and what they want. Each request passes through the same layers and
-                rules as the backend of my coffee shop project.
-              </p>
-            </div>
-            <div class="request__form" data-request-form></div>
-          </div>
-          <ol class="trace" data-trace></ol>
-          <p class="response" role="status" data-response></p>
-          <p class="request__source">
-            <span data-i18n="request.source">This runs in your browser with sample data. The real code:</span>
-            <a
-              href="https://github.com/NgoGiaBao2203/coffee-shop-be/tree/develop/api/src/main/java/coffee/api/services/services_implement/invoice"
-              >coffee-shop-be</a
-            >
-          </p>
-        </div>
-      </section>
-
-      <section class="section experience" id="experience">
+      <section class="section" id="skills">
         <div class="container">
           <div class="section__intro">
-            <h2 data-i18n="experience.title">Experience</h2>
+            <h2 data-i18n="skills.title">Skills</h2>
+            <p data-i18n="skills.lead">
+              Full-stack means I can build both the part you see and the part that runs behind it.
+            </p>
           </div>
-          <div class="jobs" data-experience></div>
+          <div class="skill-panels" data-skills></div>
         </div>
       </section>
 
-      <section class="section" id="projects">
+      <section class="section projects" id="projects">
         <div class="container">
           <div class="section__intro">
             <h2 data-i18n="projects.title">Projects</h2>
@@ -113,96 +99,92 @@
         </div>
       </section>
 
-      <section class="section skills" id="skills">
-        <div class="container">
-          <div class="section__intro">
-            <h2 data-i18n="skills.title">Skills, and where I used them</h2>
-          </div>
-          <dl class="skill-list" data-skills></dl>
-        </div>
-      </section>
-
-      <section class="about">
+      <section class="section" id="about">
         <div class="container about__grid">
-          <img
-            class="about__portrait"
-            src="assets/img/portrait-bao-640.webp"
-            width="640"
-            height="755"
-            loading="lazy"
-            alt="Ngô Gia Bảo"
-          />
-          <div class="about__text">
+          <div>
             <h2 data-i18n="about.title">About me</h2>
             <p data-i18n="about.now">
-              I like reading requirements closely and turning them into code that other people can
-              follow: one class per use case, business rules on the server, tests beside them.
+              I’m a final-year Information Technology student in Cần Thơ, looking for a developer
+              internship. I listen to what people need first, then turn it into software that is easy
+              to use.
             </p>
             <p data-i18n="about.next">
-              My next step is to learn how a real production team works and become a dependable
-              junior engineer. In the long run I want to be a senior engineer who designs systems
-              that scale.
+              I learn new things on my own, take responsibility for my part and keep to deadlines. In
+              the long run I want to become a senior software engineer.
             </p>
-            <dl class="about__facts">
-              <div>
-                <dt data-i18n="about.studyLabel">Education</dt>
-                <dd data-i18n="about.study">
-                  Information Technology, Nam Can Tho University. Expected graduation: 2027.
-                </dd>
-              </div>
-              <div>
-                <dt data-i18n="about.languageLabel">Languages</dt>
-                <dd data-i18n="about.language">
-                  Vietnamese (native), English (VSTEP level 3, B1, 10/2025).
-                </dd>
-              </div>
-            </dl>
           </div>
+          <dl class="about__facts">
+            <div>
+              <dt data-i18n="about.studyLabel">Education</dt>
+              <dd data-i18n="about.school">Nam Can Tho University</dd>
+              <dd data-i18n="about.major">Information Technology, expected graduation in 2027</dd>
+            </div>
+            <div>
+              <dt data-i18n="about.languageLabel">English</dt>
+              <dd data-i18n="about.language">VSTEP level 3 (B1), 10/2025</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
       <section class="side-work">
-        <div class="container side-work__grid">
-          <img
-            src="assets/img/photos/garden-house-1280.webp"
-            srcset="assets/img/photos/garden-house-640.webp 640w, assets/img/photos/garden-house-1280.webp 1280w"
-            sizes="(min-width: 800px) 55vw, 92vw"
-            width="1280"
-            height="854"
-            loading="lazy"
-            alt="A small wooden house in a bamboo garden"
-            data-i18n-alt="photos.gardenHouse"
-          />
-          <div>
-            <h2 data-i18n="side.title">I also take photos</h2>
-            <p data-i18n="side.text">
-              For three years I have shot events, portraits and graduations, and helped online media
-              teams at community events in Cần Thơ.
-            </p>
-            <a class="button" href="photography.html" data-i18n="side.link">Open the photography page</a>
+        <div class="container">
+          <div class="side-work__panel">
+            <div class="side-work__photos">
+              <img
+                src="assets/img/photos/couple-1280.webp"
+                srcset="assets/img/photos/couple-640.webp 640w, assets/img/photos/couple-1280.webp 1280w"
+                sizes="(min-width: 800px) 32vw, 58vw"
+                width="1280"
+                height="854"
+                loading="lazy"
+                alt="A laughing couple in front of a thatched kitchen, laundry on the line"
+                data-i18n-alt="photos.couple"
+              />
+              <img
+                src="assets/img/photos/graduation-friends-640.webp"
+                width="640"
+                height="427"
+                loading="lazy"
+                alt="Four friends holding hands on graduation day"
+                data-i18n-alt="photos.friends"
+              />
+              <img
+                src="assets/img/photos/garden-house-640.webp"
+                width="640"
+                height="427"
+                loading="lazy"
+                alt="A small wooden house in a bamboo garden"
+                data-i18n-alt="photos.gardenHouse"
+              />
+            </div>
+            <div>
+              <h2 data-i18n="side.title">I also take photos</h2>
+              <p data-i18n="side.text">
+                Three years of photographing events, portraits and graduations, beside my work in
+                software.
+              </p>
+              <a class="button" href="photography.html" data-i18n="side.link">See my photos</a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="contact" id="contact">
+    <footer class="contact section" id="contact">
       <div class="container">
-        <div class="contact__grid">
+        <div class="contact__panel">
           <div>
-            <h2 data-i18n="contact.title">Have a backend internship open?</h2>
-            <p class="contact__lead" data-i18n="contact.lead">
-              Email is the fastest way to reach me.
-            </p>
+            <h2 data-i18n="contact.title">Let’s work together</h2>
+            <p data-i18n="contact.lead">If you are looking for a full-stack intern, or have a project to talk about, send me an email.</p>
           </div>
           <ul class="contact__links">
-            <li><span>Email</span><a href="mailto:giabaongo75@gmail.com">giabaongo75@gmail.com</a></li>
-            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/giabaongo75">giabaongo75</a></li>
-            <li><span>GitHub</span><a href="https://github.com/NgoGiaBao2203">NgoGiaBao2203</a></li>
+            <li><a href="mailto:giabaongo75@gmail.com"><span>Email</span>giabaongo75@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/giabaongo75"><span>LinkedIn</span>giabaongo75</a></li>
+            <li><a href="https://github.com/NgoGiaBao2203"><span>GitHub</span>NgoGiaBao2203</a></li>
           </ul>
         </div>
-        <p class="contact__note" data-i18n="contact.note">
-          Ngô Gia Bảo, Cần Thơ, Vietnam. Built with plain HTML, CSS and JavaScript.
-        </p>
+        <p class="contact__note" data-i18n="contact.note">Ngô Gia Bảo, Cần Thơ, Vietnam.</p>
       </div>
     </footer>
   </body>

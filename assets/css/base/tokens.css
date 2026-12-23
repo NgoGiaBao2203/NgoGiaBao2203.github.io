@@ -1,29 +1,34 @@
 :root {
-  /* Colour */
-  --sage: #b3c4a7;
-  --sage-mist: #e7eddf;
-  --ground: #fcfcf8;
-  --paper: #ffffff;
-  --ink: #18261d;
-  --ink-soft: #48574c;
-  --pine: #21402f;
-  --pine-line: #41614f;
-  --roast: #9a3a1c;
-  --line: #cfd8c8;
+  /* Colour: sage from the brand, camel from the portrait */
+  --ground: #fefefb;
+  --sage-pale: #edf2e8;
+  --sage: #c5d4ba;
+  --sage-deep: #8fa886;
+  --forest: #2c4838;
+  --ink: #1e2a23;
+  --ink-soft: #55635a;
+  --camel: #c39563;
+  --camel-pale: #f6ebdd;
+  --camel-ink: #7b4d22;
+  --white: #ffffff;
+  --line: #dbe3d5;
 
   /* Type */
-  --font-display: 'Archivo', 'Segoe UI', Arial, sans-serif;
-  --font-body: 'Open Sans', 'Segoe UI', Arial, sans-serif;
-  --font-code: 'JetBrains Mono', Consolas, monospace;
-  --text-small: 0.875rem;
+  --font: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  --text-small: 0.9rem;
   --text-body: 1.0625rem;
-  --text-lead: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
-  --text-h3: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem);
-  --text-h2: clamp(1.8rem, 1.4rem + 1.7vw, 2.75rem);
-  --text-h1: clamp(2.1rem, 1.35rem + 2.7vw, 3.6rem);
+  --text-lead: clamp(1.125rem, 1.05rem + 0.4vw, 1.3rem);
+  --text-h3: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-h2: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+
+  /* Shape */
+  --radius-panel: clamp(1.25rem, 2.5vw, 2rem);
+  --radius-image: 0.75rem;
+  --radius-pill: 99rem;
+  --shadow-image: 0 1.25rem 3rem -1rem rgb(44 72 56 / 35%);
 
   /* Space */
   --gutter: clamp(1.125rem, 4vw, 3rem);
-  --content: 76rem;
-  --section: clamp(4rem, 3rem + 5vw, 7.5rem);
+  --content: 74rem;
+  --section: clamp(3.75rem, 2.75rem + 4.5vw, 6.5rem);
 }

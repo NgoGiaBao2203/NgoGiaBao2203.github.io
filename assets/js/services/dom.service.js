@@ -27,3 +27,8 @@ export function picture({ folder, name, widths, width, height, alt, sizes, class
     loading: 'lazy',
   });
 }
+
+/** Row of small labels, used for technologies */
+export function tagList(items) {
+  return el('ul', { class: 'tags' }, ...items.map((item) => el('li', {}, item)));
+}

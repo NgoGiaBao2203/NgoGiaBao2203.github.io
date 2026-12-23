@@ -1,5 +1,5 @@
 import { skills } from '../data/skills.js';
-import { el } from '../services/dom.service.js';
+import { el, tagList } from '../services/dom.service.js';
 import { onLanguageChange, pick } from '../services/i18n.service.js';
 
 export function mountSkills(container) {
@@ -10,10 +10,10 @@ export function mountSkills(container) {
 
 function buildSkill(skill) {
   return el(
-    'div',
-    {},
-    el('dt', {}, pick(skill.name)),
-    el('dd', {}, skill.items),
-    el('dd', { class: 'skill-list__used' }, pick(skill.used)),
+    'article',
+    { class: `skill-panel skill-panel--${skill.style}` },
+    el('h3', {}, pick(skill.name)),
+    el('p', {}, pick(skill.text)),
+    tagList(skill.items),
   );
 }

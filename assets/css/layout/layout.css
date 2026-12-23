@@ -10,12 +10,12 @@
 }
 
 .section__intro {
-  max-width: 44rem;
-  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+  max-width: 42rem;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 
 .section__intro p {
-  margin-top: 1rem;
+  margin-top: 0.75rem;
   color: var(--ink-soft);
   font-size: var(--text-lead);
 }

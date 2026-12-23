@@ -1,0 +1,47 @@
+.skill-panels {
+  display: grid;
+  gap: 1rem;
+}
+
+.skill-panel {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--radius-panel);
+  background: var(--sage-pale);
+}
+
+.skill-panel p {
+  max-width: 30rem;
+  margin-block: 0.5rem 1.35rem;
+}
+
+.skill-panel--frontend {
+  background: var(--camel-pale);
+}
+
+.skill-panel--backend {
+  background: var(--forest);
+  color: var(--white);
+}
+
+.skill-panel--large h3 {
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+}
+
+.skill-panel--large .tags li {
+  padding: 0.45rem 1.05rem;
+  font-size: 1.05rem;
+}
+
+@media (min-width: 760px) {
+  .skill-panels {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .skill-panel {
+    grid-column: span 2;
+  }
+
+  .skill-panel--large {
+    grid-column: span 3;
+  }
+}

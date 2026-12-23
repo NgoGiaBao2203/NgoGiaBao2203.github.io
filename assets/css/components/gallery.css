@@ -9,8 +9,10 @@
   height: 100%;
   padding: 0;
   border: 0;
-  background: var(--sage-mist);
+  border-radius: var(--radius-panel);
+  background: var(--sage-pale);
   cursor: zoom-in;
+  overflow: hidden;
 }
 
 .gallery img {
@@ -60,7 +62,7 @@
   padding: 0;
   border: 0;
   background: var(--ink);
-  color: var(--paper);
+  color: var(--white);
 }
 
 .viewer[open] {
@@ -88,9 +90,9 @@
 .viewer button {
   min-width: 2.75rem;
   min-height: 2.75rem;
-  padding: 0.4rem 0.9rem;
+  padding: 0.4rem 1.1rem;
   border: 1px solid var(--sage);
-  border-radius: 4px;
+  border-radius: var(--radius-pill);
   background: none;
 }
 
