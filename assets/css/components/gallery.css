@@ -9,8 +9,8 @@
   height: 100%;
   padding: 0;
   border: 0;
-  border-radius: var(--radius-panel);
-  background: var(--sage-pale);
+  border-radius: var(--radius);
+  background: var(--wash);
   cursor: zoom-in;
   overflow: hidden;
 }
@@ -62,7 +62,7 @@
   padding: 0;
   border: 0;
   background: var(--ink);
-  color: var(--white);
+  color: var(--ground);
 }
 
 .viewer[open] {
@@ -91,16 +91,16 @@
   min-width: 2.75rem;
   min-height: 2.75rem;
   padding: 0.4rem 1.1rem;
-  border: 1px solid var(--sage);
-  border-radius: var(--radius-pill);
+  border: 1px solid var(--on-brand-soft);
+  border-radius: 0.5rem;
   background: none;
 }
 
 .viewer button:hover {
-  background: var(--sage);
+  background: var(--ground);
   color: var(--ink);
 }
 
 .viewer :focus-visible {
-  outline-color: var(--sage);
+  outline-color: var(--ground);
 }

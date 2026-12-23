@@ -43,11 +43,11 @@ Imports go one way: `pages` → `components` → `services` → `data`.
 
 | What | Where |
 | :--- | :--- |
-| Projects | `assets/js/data/projects.js` |
+| Main project and other projects | `assets/js/data/projects.js` |
 | Skills | `assets/js/data/skills.js` |
 | Photos and events | `assets/js/data/media.js` |
 | Headings and buttons | `assets/js/data/i18n/en.js` and `vi.js` (same keys in both) |
-| Colours, type, spacing | `assets/css/base/tokens.css` |
+| Colours, type, spacing | `assets/css/base/tokens.css` (`--brand` and `--accent` recolour the whole site) |
 
 ## Branches
 

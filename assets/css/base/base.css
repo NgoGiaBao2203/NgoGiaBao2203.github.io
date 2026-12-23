@@ -42,8 +42,8 @@ h3,
 h4 {
   margin: 0;
   font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
+  line-height: 1.2;
+  letter-spacing: -0.028em;
   text-wrap: balance;
 }
 
@@ -67,7 +67,7 @@ img {
 }
 
 a {
-  color: var(--forest);
+  color: var(--accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
@@ -83,13 +83,13 @@ button {
 }
 
 :focus-visible {
-  outline: 3px solid var(--camel);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--forest);
-  color: var(--white);
+  background: var(--brand);
+  color: var(--on-brand);
 }
 
 .skip-link {
@@ -97,7 +97,7 @@ button {
   inset: 0 auto auto 0;
   z-index: 20;
   padding: 0.75rem 1.25rem;
-  background: var(--white);
+  background: var(--ground);
   transform: translateY(-110%);
 }
 

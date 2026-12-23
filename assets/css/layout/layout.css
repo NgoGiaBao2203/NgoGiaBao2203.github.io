@@ -9,13 +9,10 @@
   padding-block: var(--section);
 }
 
-.section__intro {
-  max-width: 42rem;
-  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+.section--line {
+  position: relative;
 }
 
-.section__intro p {
-  margin-top: 0.75rem;
-  color: var(--ink-soft);
-  font-size: var(--text-lead);
+.section__title {
+  margin-bottom: clamp(1.75rem, 4vw, 3.25rem);
 }

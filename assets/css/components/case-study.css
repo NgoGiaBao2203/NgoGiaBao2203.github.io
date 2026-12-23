@@ -1,0 +1,177 @@
+/* The main project. The first screen hangs over the bottom edge of the brand block. */
+.case__top {
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(7rem, 22vw, 19rem);
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.case__head {
+  display: grid;
+  gap: 1.5rem clamp(2rem, 6vw, 6rem);
+}
+
+.case__head h2 {
+  font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.4rem);
+}
+
+.case__head p {
+  font-size: var(--text-lead);
+}
+
+.case__head .case__meta {
+  margin-top: 1rem;
+  color: var(--on-brand-soft);
+  font-size: var(--text-body);
+}
+
+.case__cover {
+  margin-top: calc(-1 * clamp(4.5rem, 19vw, 16rem));
+}
+
+.case__screen {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.case__caption {
+  display: grid;
+  gap: 0.5rem clamp(2rem, 6vw, 6rem);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.case__caption p,
+.case__row p {
+  max-width: 34rem;
+  color: var(--ink-soft);
+  font-size: var(--text-lead);
+}
+
+.case__row {
+  display: grid;
+  gap: 1.5rem clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  margin-top: clamp(4rem, 9vw, 8rem);
+}
+
+.case__row p {
+  margin-top: 0.75rem;
+}
+
+.case__phones {
+  display: grid;
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  margin-top: clamp(4rem, 9vw, 8rem);
+  padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 5vw, 4.5rem) 0;
+  border-radius: calc(var(--radius) * 1.5);
+  background: var(--wash);
+  overflow: hidden;
+}
+
+.case__phones p {
+  margin-top: 0.75rem;
+  color: var(--ink-soft);
+  font-size: var(--text-lead);
+}
+
+.case__phones-text {
+  padding-bottom: clamp(0rem, 4vw, 4rem);
+}
+
+.case__phone-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.6rem, 2vw, 1.75rem);
+  align-items: start;
+  margin-bottom: clamp(-6rem, -7vw, -2rem);
+}
+
+.case__phone-row img {
+  width: 100%;
+  border: clamp(3px, 0.5vw, 6px) solid var(--ink);
+  border-radius: clamp(0.8rem, 2.2vw, 1.75rem);
+}
+
+.case__phone-row img:nth-child(2) {
+  margin-top: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.case__points {
+  display: grid;
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  margin-top: clamp(3.5rem, 7vw, 6rem);
+}
+
+.case__points div {
+  padding-top: 1.35rem;
+  border-top: 3px solid var(--brand);
+}
+
+.case__points h3 {
+  font-size: 1.25rem;
+}
+
+.case__points p {
+  margin-top: 0.5rem;
+  color: var(--ink-soft);
+}
+
+.case__end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.case__end p {
+  max-width: 38rem;
+}
+
+.case__end p span {
+  color: var(--ink-soft);
+}
+
+.case__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (min-width: 760px) {
+  .case__points {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .case__head,
+  .case__caption {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: end;
+  }
+
+  .case__caption {
+    align-items: start;
+  }
+
+  .case__row {
+    grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  }
+
+  .case__row:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+  }
+
+  .case__row:nth-of-type(even) img {
+    order: 2;
+  }
+
+  .case__phones {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  }
+}

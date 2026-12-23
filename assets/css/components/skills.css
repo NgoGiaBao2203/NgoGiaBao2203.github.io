@@ -1,47 +1,59 @@
-.skill-panels {
+/* Two large columns for the two halves of full-stack, then three small ones */
+.skill-list {
   display: grid;
-  gap: 1rem;
+  gap: clamp(2.25rem, 4vw, 3.5rem) clamp(2rem, 5vw, 5rem);
 }
 
-.skill-panel {
-  padding: clamp(1.5rem, 3vw, 2.25rem);
-  border-radius: var(--radius-panel);
-  background: var(--sage-pale);
+.skill {
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
 }
 
-.skill-panel p {
-  max-width: 30rem;
-  margin-block: 0.5rem 1.35rem;
+.skill p {
+  max-width: 28rem;
+  margin-top: 0.4rem;
+  color: var(--ink-soft);
 }
 
-.skill-panel--frontend {
-  background: var(--camel-pale);
+.skill h3 {
+  font-size: 1.25rem;
 }
 
-.skill-panel--backend {
-  background: var(--forest);
-  color: var(--white);
+.skill ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.1rem;
+  margin-top: 1rem;
+  font-weight: 600;
 }
 
-.skill-panel--large h3 {
-  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+.skill--large {
+  padding-top: 1.75rem;
+  border-top: 3px solid var(--brand);
 }
 
-.skill-panel--large .tags li {
-  padding: 0.45rem 1.05rem;
-  font-size: 1.05rem;
+.skill--large h3 {
+  font-size: var(--text-h3);
+}
+
+.skill--large ul {
+  gap: 0.15rem 1.5rem;
+  margin-top: 1.35rem;
+  color: var(--accent);
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.65rem);
+  letter-spacing: -0.02em;
 }
 
 @media (min-width: 760px) {
-  .skill-panels {
+  .skill-list {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 
-  .skill-panel {
+  .skill {
     grid-column: span 2;
   }
 
-  .skill-panel--large {
+  .skill--large {
     grid-column: span 3;
   }
 }

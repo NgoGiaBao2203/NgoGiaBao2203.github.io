@@ -1,0 +1,29 @@
+.project-list {
+  border-top: 1px solid var(--ink);
+}
+
+.project-list li {
+  display: grid;
+  gap: 0.35rem 2.5rem;
+  padding-block: 1.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.project-list h3 {
+  font-size: 1.25rem;
+}
+
+.project-list__meta {
+  color: var(--ink-soft);
+}
+
+@media (min-width: 760px) {
+  .project-list li {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 0.85fr);
+    align-items: baseline;
+  }
+
+  .project-list__meta {
+    text-align: right;
+  }
+}

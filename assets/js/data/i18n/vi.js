@@ -9,20 +9,15 @@ export const vi = {
   'nav.about': 'Giới thiệu',
   'nav.photography': 'Nhiếp ảnh',
 
-  'hero.hello': 'Xin chào, tôi là',
   'hero.role': 'Lập trình viên Full-stack',
   'hero.lead':
     'Tôi làm trọn vẹn một ứng dụng web: từ giao diện người dùng nhìn thấy, hệ thống chạy phía sau, đến việc đưa lên mạng để mọi người sử dụng.',
   'hero.projects': 'Xem dự án',
   'hero.contact': 'Liên hệ',
 
-  'skills.title': 'Kỹ năng',
-  'skills.lead': 'Full-stack nghĩa là tôi làm được cả phần bạn nhìn thấy lẫn phần chạy phía sau.',
-
-  'projects.title': 'Dự án',
   'projects.more': 'Dự án khác',
-  'projects.note': 'Giao diện thật với dữ liệu mẫu, trên máy tính và điện thoại.',
-  'projects.screens': 'Chọn màn hình',
+  'projects.stack': 'Công nghệ:',
+  'projects.note': 'Giao diện là thật, dữ liệu là dữ liệu mẫu.',
 
   'about.title': 'Giới thiệu',
   'about.now':
@@ -54,7 +49,6 @@ export const vi = {
   'media.close': 'Đóng',
   'media.skillsTitle': 'Việc tôi làm trong một buổi chụp',
   'media.eventsTitle': 'Hoạt động cộng đồng ở Cần Thơ',
-  'media.eventsLead': 'Tôi tham gia đội truyền thông online của các chương trình này với vai trò chụp ảnh.',
   'media.contactTitle': 'Bạn cần người chụp ảnh?',
   'media.contactLead': 'Gửi tôi ngày, địa điểm và điều bạn muốn lưu lại.',
 

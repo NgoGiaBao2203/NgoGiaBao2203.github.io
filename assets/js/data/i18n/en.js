@@ -9,21 +9,15 @@ export const en = {
   'nav.about': 'About',
   'nav.photography': 'Photography',
 
-  'hero.hello': 'Hello, I’m',
   'hero.role': 'Full-stack Developer',
   'hero.lead':
     'I build complete web applications: the screens people use, the system behind them, and the work of putting them online.',
-  'hero.projects': 'See my projects',
+  'hero.projects': 'See my project',
   'hero.contact': 'Contact me',
 
-  'skills.title': 'Skills',
-  'skills.lead':
-    'Full-stack means I can build both the part you see and the part that runs behind it.',
-
-  'projects.title': 'Projects',
   'projects.more': 'Other projects',
-  'projects.note': 'Real interface with sample data, on a computer and on a phone.',
-  'projects.screens': 'Choose a screen',
+  'projects.stack': 'Built with',
+  'projects.note': 'The screens are real, the data is sample data.',
 
   'about.title': 'About me',
   'about.now':
@@ -56,7 +50,6 @@ export const en = {
   'media.close': 'Close',
   'media.skillsTitle': 'What I do on a shoot',
   'media.eventsTitle': 'Community events in Cần Thơ',
-  'media.eventsLead': 'I joined the online media teams of these programmes as a photographer.',
   'media.contactTitle': 'Need a photographer?',
   'media.contactLead': 'Send me the date, the place and what you want to remember.',
 
