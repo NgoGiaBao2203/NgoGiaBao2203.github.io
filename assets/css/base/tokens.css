@@ -1,0 +1,29 @@
+:root {
+  /* Colour */
+  --sage: #b3c4a7;
+  --sage-mist: #e7eddf;
+  --ground: #fcfcf8;
+  --paper: #ffffff;
+  --ink: #18261d;
+  --ink-soft: #48574c;
+  --pine: #21402f;
+  --pine-line: #41614f;
+  --roast: #9a3a1c;
+  --line: #cfd8c8;
+
+  /* Type */
+  --font-display: 'Archivo', 'Segoe UI', Arial, sans-serif;
+  --font-body: 'Open Sans', 'Segoe UI', Arial, sans-serif;
+  --font-code: 'JetBrains Mono', Consolas, monospace;
+  --text-small: 0.875rem;
+  --text-body: 1.0625rem;
+  --text-lead: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+  --text-h3: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem);
+  --text-h2: clamp(1.8rem, 1.4rem + 1.7vw, 2.75rem);
+  --text-h1: clamp(2.1rem, 1.35rem + 2.7vw, 3.6rem);
+
+  /* Space */
+  --gutter: clamp(1.125rem, 4vw, 3rem);
+  --content: 76rem;
+  --section: clamp(4rem, 3rem + 5vw, 7.5rem);
+}

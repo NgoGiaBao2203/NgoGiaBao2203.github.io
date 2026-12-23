@@ -1,0 +1,30 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--pine);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--pine);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--pine);
+  color: var(--paper);
+}
+
+.button--primary {
+  background: var(--pine);
+  color: var(--paper);
+}
+
+.button--primary:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+}

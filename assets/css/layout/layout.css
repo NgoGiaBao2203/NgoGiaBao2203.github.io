@@ -1,0 +1,21 @@
+.container {
+  width: 100%;
+  max-width: calc(var(--content) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section);
+}
+
+.section__intro {
+  max-width: 44rem;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.section__intro p {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  font-size: var(--text-lead);
+}

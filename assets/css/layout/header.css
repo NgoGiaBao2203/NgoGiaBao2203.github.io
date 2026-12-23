@@ -1,0 +1,98 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--pine);
+  color: var(--paper);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2.5vw, 2rem);
+  min-height: 4rem;
+}
+
+.site-header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header a:hover,
+.site-header a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+}
+
+.site-header :focus-visible {
+  outline-color: var(--sage);
+}
+
+.site-header__name {
+  margin-right: auto;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-stretch: 112%;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: flex;
+  gap: clamp(1rem, 2.2vw, 1.75rem);
+  font-size: 0.9375rem;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  white-space: nowrap;
+}
+
+.language {
+  display: flex;
+  flex: none;
+}
+
+.language button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--sage);
+  font-size: 0.9375rem;
+}
+
+.language button[aria-pressed='true'] {
+  color: var(--paper);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+}
+
+/* Phones: name and language on the first row, links on a second full-width row */
+@media (max-width: 760px) {
+  .site-header__inner {
+    flex-wrap: wrap;
+    gap: 0 0.75rem;
+    min-height: 3.25rem;
+    padding-top: 0.25rem;
+  }
+
+  .site-nav {
+    order: 3;
+    flex: 1 0 100%;
+    justify-content: space-between;
+    gap: 0.5rem;
+    border-top: 1px solid var(--pine-line);
+    font-size: 0.875rem;
+  }
+
+  html {
+    scroll-padding-top: 7rem;
+  }
+}
