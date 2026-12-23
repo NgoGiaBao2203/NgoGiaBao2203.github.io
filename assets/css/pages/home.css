@@ -1,0 +1,187 @@
+.hero {
+  background: var(--sage);
+}
+
+.hero__grid {
+  display: grid;
+  gap: 2.5rem clamp(2rem, 5vw, 5rem);
+}
+
+.hero__text {
+  padding-top: clamp(2.25rem, 4.5vw, 3.75rem);
+}
+
+.hero__lead {
+  max-width: 38rem;
+  margin-top: 1.25rem;
+  font-size: var(--text-lead);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.hero__receipt {
+  padding-bottom: 2.5rem;
+}
+
+@media (min-width: 860px) {
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+  }
+
+  .hero__text {
+    padding-bottom: 2.75rem;
+  }
+}
+
+/* Experience */
+.experience {
+  background: var(--sage-mist);
+}
+
+.jobs {
+  display: grid;
+  gap: 2.5rem clamp(2rem, 6vw, 5rem);
+}
+
+.job {
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--pine);
+}
+
+.job__time {
+  margin-bottom: 0.35rem;
+  color: var(--ink-soft);
+}
+
+.job p:last-child {
+  max-width: 36rem;
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 800px) {
+  .jobs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Skills */
+.skills {
+  background: var(--sage-mist);
+}
+
+.skill-list {
+  border-top: 2px solid var(--pine);
+}
+
+.skill-list > div {
+  display: grid;
+  gap: 0.25rem 2rem;
+  padding-block: 1.1rem;
+  border-bottom: 1px solid #b9c7af;
+}
+
+.skill-list dt {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-stretch: 112%;
+  font-weight: 700;
+}
+
+.skill-list__used {
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 800px) {
+  .skill-list > div {
+    grid-template-columns: 11rem minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: baseline;
+  }
+}
+
+/* About */
+.about {
+  background: var(--sage-mist);
+}
+
+.about__grid {
+  display: grid;
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+  align-items: end;
+}
+
+.about__text {
+  padding-bottom: var(--section);
+}
+
+.about__text p {
+  max-width: 38rem;
+  margin-top: 1.1rem;
+}
+
+.about__facts {
+  margin-top: 2rem;
+  border-top: 1px solid var(--pine);
+}
+
+.about__facts div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 0.85rem;
+  border-bottom: 1px solid #b9c7af;
+}
+
+.about__facts dt {
+  color: var(--ink-soft);
+}
+
+/* The portrait has a white backdrop; multiply lets the section colour through */
+.about__portrait {
+  width: min(100%, 25rem);
+  margin-inline: auto;
+  mix-blend-mode: multiply;
+}
+
+@media (min-width: 860px) {
+  .about__grid {
+    grid-template-columns: 25rem minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 859px) {
+  .about__portrait {
+    order: 2;
+    width: min(78%, 20rem);
+  }
+
+  .about__text {
+    padding-bottom: 0;
+  }
+}
+
+/* Photography teaser */
+.side-work {
+  padding-block: var(--section);
+}
+
+.side-work__grid {
+  display: grid;
+  gap: 1.75rem clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.side-work p {
+  margin-block: 1rem 1.6rem;
+}
+
+@media (min-width: 800px) {
+  .side-work__grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+}

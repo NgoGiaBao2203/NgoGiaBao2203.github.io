@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ngô Gia Bảo, software developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ngô Gia Bảo, a final-year IT student in Cần Thơ who builds backends with Java Spring Boot and ASP.NET Core."
+    />
+    <meta name="theme-color" content="#21402f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ngô Gia Bảo, software developer" />
+    <meta
+      property="og:description"
+      content="Backends with Java Spring Boot and ASP.NET Core. Final-year IT student in Cần Thơ, Vietnam."
+    />
+    <meta property="og:url" content="https://ngogiabao2203.github.io/" />
+    <meta property="og:image" content="https://ngogiabao2203.github.io/assets/img/share.jpg" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="assets/css/base/fonts.css" />
+    <link rel="stylesheet" href="assets/css/base/tokens.css" />
+    <link rel="stylesheet" href="assets/css/base/base.css" />
+    <link rel="stylesheet" href="assets/css/layout/layout.css" />
+    <link rel="stylesheet" href="assets/css/layout/header.css" />
+    <link rel="stylesheet" href="assets/css/layout/footer.css" />
+    <link rel="stylesheet" href="assets/css/components/button.css" />
+    <link rel="stylesheet" href="assets/css/components/invoice-demo.css" />
+    <link rel="stylesheet" href="assets/css/components/project.css" />
+    <link rel="stylesheet" href="assets/css/pages/home.css" />
+    <script type="module" src="assets/js/pages/home.page.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-header__name" href="index.html" aria-current="page">Ngô Gia Bảo</a>
+        <nav class="site-nav" aria-label="Main" data-i18n-label="nav.label">
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="photography.html" data-i18n="nav.photography">Photography</a>
+        </nav>
+        <div class="language" role="group" aria-label="Language" data-i18n-label="common.language">
+          <button type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+          <button type="button" data-language="vi" aria-pressed="false" aria-label="Tiếng Việt">VI</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__text">
+            <h1 data-i18n="hero.title">I’m Ngô Gia Bảo, a software developer focused on the backend.</h1>
+            <p class="hero__lead" data-i18n="hero.lead">
+              I build APIs with Java Spring Boot and ASP.NET Core, and the React interface when a
+              project needs one. I’m a final-year IT student in Cần Thơ, looking for a Backend
+              Developer internship.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#projects" data-i18n="hero.projects">See my projects</a>
+              <a class="button" href="mailto:giabaongo75@gmail.com" data-i18n="hero.email">Email me</a>
+            </div>
+          </div>
+          <div class="hero__receipt" data-receipt></div>
+        </div>
+      </section>
+
+      <section class="request" aria-labelledby="request-title">
+        <div class="container">
+          <div class="request__controls">
+            <div>
+              <h2 class="request__title" id="request-title" data-i18n="request.title">
+                Try to pay this bill
+              </h2>
+              <p class="request__help" data-i18n="request.help">
+                Pick who is asking and what they want. Each request passes through the same layers and
+                rules as the backend of my coffee shop project.
+              </p>
+            </div>
+            <div class="request__form" data-request-form></div>
+          </div>
+          <ol class="trace" data-trace></ol>
+          <p class="response" role="status" data-response></p>
+          <p class="request__source">
+            <span data-i18n="request.source">This runs in your browser with sample data. The real code:</span>
+            <a
+              href="https://github.com/NgoGiaBao2203/coffee-shop-be/tree/develop/api/src/main/java/coffee/api/services/services_implement/invoice"
+              >coffee-shop-be</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="container">
+          <div class="section__intro">
+            <h2 data-i18n="experience.title">Experience</h2>
+          </div>
+          <div class="jobs" data-experience></div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__intro">
+            <h2 data-i18n="projects.title">Projects</h2>
+          </div>
+          <div data-projects></div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="container">
+          <div class="section__intro">
+            <h2 data-i18n="skills.title">Skills, and where I used them</h2>
+          </div>
+          <dl class="skill-list" data-skills></dl>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="container about__grid">
+          <img
+            class="about__portrait"
+            src="assets/img/portrait-bao-640.webp"
+            width="640"
+            height="755"
+            loading="lazy"
+            alt="Ngô Gia Bảo"
+          />
+          <div class="about__text">
+            <h2 data-i18n="about.title">About me</h2>
+            <p data-i18n="about.now">
+              I like reading requirements closely and turning them into code that other people can
+              follow: one class per use case, business rules on the server, tests beside them.
+            </p>
+            <p data-i18n="about.next">
+              My next step is to learn how a real production team works and become a dependable
+              junior engineer. In the long run I want to be a senior engineer who designs systems
+              that scale.
+            </p>
+            <dl class="about__facts">
+              <div>
+                <dt data-i18n="about.studyLabel">Education</dt>
+                <dd data-i18n="about.study">
+                  Information Technology, Nam Can Tho University. Expected graduation: 2027.
+                </dd>
+              </div>
+              <div>
+                <dt data-i18n="about.languageLabel">Languages</dt>
+                <dd data-i18n="about.language">
+                  Vietnamese (native), English (VSTEP level 3, B1, 10/2025).
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="side-work">
+        <div class="container side-work__grid">
+          <img
+            src="assets/img/photos/garden-house-1280.webp"
+            srcset="assets/img/photos/garden-house-640.webp 640w, assets/img/photos/garden-house-1280.webp 1280w"
+            sizes="(min-width: 800px) 55vw, 92vw"
+            width="1280"
+            height="854"
+            loading="lazy"
+            alt="A small wooden house in a bamboo garden"
+            data-i18n-alt="photos.gardenHouse"
+          />
+          <div>
+            <h2 data-i18n="side.title">I also take photos</h2>
+            <p data-i18n="side.text">
+              For three years I have shot events, portraits and graduations, and helped online media
+              teams at community events in Cần Thơ.
+            </p>
+            <a class="button" href="photography.html" data-i18n="side.link">Open the photography page</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div>
+            <h2 data-i18n="contact.title">Have a backend internship open?</h2>
+            <p class="contact__lead" data-i18n="contact.lead">
+              Email is the fastest way to reach me.
+            </p>
+          </div>
+          <ul class="contact__links">
+            <li><span>Email</span><a href="mailto:giabaongo75@gmail.com">giabaongo75@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/giabaongo75">giabaongo75</a></li>
+            <li><span>GitHub</span><a href="https://github.com/NgoGiaBao2203">NgoGiaBao2203</a></li>
+          </ul>
+        </div>
+        <p class="contact__note" data-i18n="contact.note">
+          Ngô Gia Bảo, Cần Thơ, Vietnam. Built with plain HTML, CSS and JavaScript.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
